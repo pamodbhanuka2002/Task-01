@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Freshwear — performance clothing designed for comfort, freshness and confidence.">
+  <title>FRESHWEAR | Stay Fresh. Stay Confident.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">ENGINEERED FOR EVERYDAY FRESHNESS · FREE DELIVERY ON ORDERS OVER LKR 10,000</div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Freshwear home">FRESH<span>WEAR</span><i>.</i></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#technology">Technology</a>
+      <a href="#about">Our Story</a><a href="#sustainability">Sustainability</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Search">⌕</button>
+      <a class="icon-button account-link" href="#contact" aria-label="Account">♙</a>
+      <button class="cart-button" id="cartOpen">BAG <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">THE NEW STANDARD IN EVERYDAY COMFORT</p>
+        <h1>STAY FRESH.<br><em>STAY CONFIDENT.</em></h1>
+        <p>Thoughtfully designed clothing made to keep up with your day — from your first move to your final stop.</p>
+        <div class="hero-buttons"><a class="button button-light" href="#shop">SHOP THE COLLECTION <span>↗</span></a><a class="text-link light-link" href="#technology">Discover our technology</a></div>
+      </div>
+      <div class="hero-caption">MOVE FREELY. FEEL FRESH.</div>
+    </section>
+
+    <section class="benefits section-wrap">
+      <div class="benefit"><span class="benefit-icon">✳</span><div><h3>Odour control</h3><p>Designed to help manage odour-causing microbes.</p></div></div>
+      <div class="benefit"><span class="benefit-icon">≈</span><div><h3>Moisture management</h3><p>Fabric options selected to help manage sweat.</p></div></div>
+      <div class="benefit"><span class="benefit-icon">◌</span><div><h3>Breathable comfort</h3><p>Comfort-led fabrics for your everyday routine.</p></div></div>
+      <div class="benefit"><span class="benefit-icon">↻</span><div><h3>Made to move</h3><p>Versatile essentials for active lifestyles.</p></div></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR EVERYDAY FAVOURITE</p><h2>THE FRESH<br><em>COLLECTION.</em></h2></div>
+        <p class="section-intro">Performance-minded essentials. Clean silhouettes. Comfort that goes wherever you do.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filter-pills" id="filters">
+          <button class="filter active" data-category="All">All products</button>
+          <button class="filter" data-category="T-Shirts">T-Shirts</button>
+          <button class="filter" data-category="Activewear">Activewear</button>
+          <button class="filter" data-category="Essentials">Essentials</button>
+        </div>
+        <label class="search-box" id="searchBox"><span>⌕</span><input id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"></label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="technology" id="technology">
+      <div class="technology-image" role="img" aria-label="Close-up view of technical performance fabric"></div>
+      <div class="technology-copy">
+        <p class="eyebrow light">SCIENCE MEETS EVERYDAY STYLE</p>
+        <h2>FRESHNESS IS<br><em>BUILT IN.</em></h2>
+        <p class="tech-lead">Great clothing starts with considered materials and thoughtful construction.</p>
+        <div class="tech-point"><b>01</b><div><h3>Odour-management finishes</h3><p>Selected styles can use textile treatments designed to help limit odour-causing microbial activity.</p></div></div>
+        <div class="tech-point"><b>02</b><div><h3>Moisture-aware fabrics</h3><p>Fabric structure and fibre selection can help move moisture away from the skin.</p></div></div>
+        <div class="tech-point"><b>03</b><div><h3>Comfort-led construction</h3><p>Lightweight materials and considered fits support comfortable movement.</p></div></div>
+        <a class="button button-outline" href="#faq">LEARN HOW IT WORKS ↗</a>
+        <p class="disclaimer">Technology and performance vary by product. See individual product specifications for verified features.</p>
+      </div>
+    </section>
+
+    <section class="story section-wrap" id="about">
+      <div class="story-copy"><p class="eyebrow">A BETTER FEELING, EVERY DAY</p><h2>MORE THAN<br><em>WHAT YOU WEAR.</em></h2>
+        <p>Freshwear is built around a simple idea: your clothing should work with your lifestyle. We bring together considered fabrics, versatile design and a fresh approach to everyday essentials.</p>
+        <p>Whether you're heading to the gym, commuting or meeting friends, feel comfortable and ready for what comes next.</p>
+        <a class="text-link dark-link" href="#shop">Explore the collection ↗</a>
+      </div>
+      <div class="story-image"></div>
+    </section>
+
+    <section class="sustainability" id="sustainability">
+      <div class="sustainability-inner"><p class="eyebrow light">THINK LONGER. WEAR BETTER.</p><h2>GOOD DESIGN<br>GOES <em>FURTHER.</em></h2>
+        <p>We believe in creating versatile pieces you'll want to wear again and again. Our ambition is to make thoughtful material choices, build for durability and reduce unnecessary waste as we grow.</p>
+        <a class="button button-light" href="#faq">OUR APPROACH ↗</a>
+      </div>
+    </section>
+
+    <section class="reviews section-wrap">
+      <p class="eyebrow">THE FRESHWEAR FEELING</p><h2>MADE FOR <em>REAL LIFE.</em></h2>
+      <div class="review-grid">
+        <article class="review-card"><div class="stars">★★★★★</div><p>“A clean, comfortable fit that works for my busy days.”</p><span>— SAMPLE CUSTOMER REVIEW</span></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“Love the simple design. Easy to wear for training or casual plans.”</p><span>— SAMPLE CUSTOMER REVIEW</span></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“The fabric feels light and comfortable. Looking forward to more colours.”</p><span>— SAMPLE CUSTOMER REVIEW</span></article>
+      </div>
+      <p class="sample-note">Demo content: replace these sample testimonials with genuine customer reviews before publishing.</p>
+    </section>
+
+    <section class="faq section-wrap" id="faq">
+      <div><p class="eyebrow">GOOD TO KNOW</p><h2>FREQUENTLY<br><em>ASKED.</em></h2></div>
+      <div class="faq-list">
+        <details><summary>What does odour-resistant mean?</summary><p>Odour-resistant textiles are designed to help manage unwanted smells. The approach and level of performance depend on the fabric and treatment used in each product.</p></details>
+        <details><summary>Does odour-resistant mean odour-proof?</summary><p>No. No clothing can guarantee that odour will never develop. Washing, wear conditions and product construction all affect performance.</p></details>
+        <details><summary>How should I wash my Freshwear clothing?</summary><p>Follow the care label on each garment. In general, wash with similar colours and avoid care methods that are not recommended on the label.</p></details>
+        <details><summary>How do I choose the right size?</summary><p>Check the size guide on the product page. If you're between sizes, compare the garment measurements with a piece of clothing you already own.</p></details>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow light">GOOD THINGS, FRESH IN YOUR INBOX</p><h2>JOIN THE FRESHNESS<br><em>MOVEMENT.</em></h2>
+      <form id="newsletterForm"><input type="email" placeholder="Enter your email address" required aria-label="Email address"><button type="submit">SIGN ME UP ↗</button></form>
+      <p id="newsletterMessage" class="form-message"></p>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div><p class="eyebrow">WE'RE HERE TO HELP</p><h2>LET'S<br><em>CONNECT.</em></h2><p>Questions about a product, an order or our fabric technology? Send us a message.</p><p class="contact-detail">Email: hello@freshwear.example<br>WhatsApp: +94 XX XXX XXXX<br>Location: Sri Lanka</p></div>
+      <form class="contact-form" id="contactForm"><label>Your name<input required placeholder="Name"></label><label>Email address<input type="email" required placeholder="Email"></label><label>How can we help?<textarea rows="4" required placeholder="Write your message..."></textarea></label><button class="button button-dark" type="submit">SEND MESSAGE ↗</button><p id="contactMessage" class="form-message"></p></form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top"><a class="logo footer-logo" href="#home">FRESH<span>WEAR</span><i>.</i></a><p>INNOVATIVE CLOTHING.<br>EVERYDAY CONFIDENCE.</p><div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TK</a></div></div>
+    <div class="footer-bottom"><span>© 2026 FRESHWEAR. DEMO BRAND WEBSITE.</span><div><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-panel"><div class="cart-head"><h2>YOUR BAG</h2><button id="cartClose" aria-label="Close cart">✕</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is currently empty.</p></div><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">LKR 0</strong></div><button class="button button-dark checkout-button" id="checkoutButton">CONTINUE TO CHECKOUT</button><p class="cart-note">Demo storefront. Checkout and payment are not connected.</p></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
